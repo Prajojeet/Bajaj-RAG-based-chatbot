@@ -1,0 +1,18 @@
+# API
+fastapi
+uvicorn
+pydantic-settings
+
+# Parsing + chunking
+unstructured[pdf,docx,pptx,xlsx,md]
+langchain-core
+langchain-text-splitters
+
+# Retrieval (step 2)
+langchain-community
+langchain-openai
+faiss-cpu
+rank-bm25
+
+# LLM-as-judge (Claude, a different model family from the GPT models we evaluate)
+anthropic
